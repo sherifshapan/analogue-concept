@@ -8,11 +8,11 @@
 @font-face{font-family:Vazirmatn;font-weight:400;font-display:swap;src:url(assets/fonts/Vazirmatn-Regular.woff2)format("woff2")}
 @font-face{font-family:Vazirmatn;font-weight:600;font-display:swap;src:url(assets/fonts/Vazirmatn-SemiBold.woff2)format("woff2")}
 @font-face{font-family:Vazirmatn;font-weight:900;font-display:swap;src:url(assets/fonts/Vazirmatn-Black.woff2)format("woff2")}
-:root{--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:clamp(38px,11.6vw,54px);--sh:28px;--sn:19px;--sb:16px;--sc:12.5px;--e:cubic-bezier(.22,1,.36,1)}
+:root{--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:clamp(40px,11.3vw,52px);--sh:30px;--sn:20px;--sb:16px;--sc:12.5px;--e:cubic-bezier(.22,1,.36,1)}
 *,::before,::after{box-sizing:border-box}
 html,body{overflow-x:hidden}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--lim);color:var(--ink);font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-size:var(--sb);font-weight:400;line-height:1.95}
+body{margin:0;background:var(--lim);color:var(--ink);font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-size:var(--sb);font-weight:400;line-height:1.9}
 h1,h2,h3,p,ul,figure,figcaption,blockquote{margin:0}
 ul{padding:0;list-style:none}
 img{display:block;width:100%;height:100%;object-fit:cover}
@@ -28,13 +28,14 @@ img[src$="studio-portrait.webp"]{object-position:50% 38%}
 img[src$="studio-team.webp"]{object-position:50% 30%}
 img[src$="studio-workshop.webp"]{object-position:50% 48%}
 figure{width:100vw;position:relative;overflow:hidden;background:var(--ink)}
+.cl figure{width:100%}
 time{letter-spacing:.06em;font-variant-numeric:tabular-nums}
-h2{font-size:var(--sh);line-height:1.3;font-weight:900}
+h2{font-size:var(--sh);line-height:1.3;font-weight:700}
 .tm,.lb{display:block;font-size:var(--sc);line-height:1.7;font-weight:600}
-.mh,.lb,.se{margin-top:10px}
+.mh,.lb,.se{margin-top:8px}
 .ph-64{height:64vh}.ph-70{height:70vh}.ph-88{height:88vh}.ph-100{height:100vh}
-.ps::after{content:"";position:absolute;inset-inline:0;bottom:0;height:58%;background:linear-gradient(to top,rgba(20,17,13,.72),rgba(20,17,13,0))}
-.op{position:absolute;inset-inline:0;bottom:0;z-index:2;max-width:1102px;margin-inline:auto;padding:0 24px 34px;color:var(--w)}
+.ps::after{content:"";position:absolute;inset-inline:0;bottom:0;height:58%;background:linear-gradient(to top,rgba(20,17,13,.7),rgba(20,17,13,0))}
+.op{position:absolute;inset-inline:0;bottom:0;z-index:2;max-width:1102px;margin-inline:auto;padding:0 24px 32px;color:var(--w)}
 .op .se{max-width:34rem}
 .op--l{text-align:left}
 .op--n{max-width:calc(100% - 84px);padding-inline-start:24px}
@@ -45,44 +46,46 @@ h2{font-size:var(--sh);line-height:1.3;font-weight:900}
 .tb,.mt{padding:64px 24px}
 .tb>*, .mt>*{max-width:36rem}
 .tb--n>*{max-width:30rem}
-.tb--i,.mt--i{padding-inline-start:44px}
+.tb--i,.mt--i{padding-inline-start:48px}
 .tb--l,.mt--l{text-align:left}
 .tb--l>*,.mt--l>*{margin-inline-start:auto}
-.tb h2+p,.tb p+p,.mt h2+p{margin-top:18px}
-.mt .tm{font-size:22px;font-weight:600;color:var(--cop)}
+.tb h2+p,.tb p+p,.mt h2+p{margin-top:16px}
+.mt .tm{font-size:var(--sc);font-weight:600;color:var(--ink)}
 .mt .lb{color:var(--ink)}
 .mt--st{background:var(--sto)}
 .hero{position:relative;width:100vw;height:100svh;background:var(--ink)}
 .hero figure{height:100%}
 .hero img{height:calc(100% + 64px);margin-top:-32px;object-position:50% 46%}
-.br,.ht,.cue{position:absolute;inset-inline:0;z-index:2;max-width:1102px;margin-inline:auto;padding-inline:24px;color:var(--w)}
-.br{top:24px;font-size:var(--sn);line-height:1.4;font-weight:600}
+.br,.ht,.cue{position:absolute;inset-inline:0;z-index:2;max-width:1102px;margin-inline:auto;padding-inline:20px;color:var(--w)}
+.br{top:24px;padding-inline:24px;font-size:var(--sn);line-height:1.4;font-weight:600}
 .ht{bottom:56px}
-.ht h1{font-size:var(--sd);line-height:1.16;font-weight:900;letter-spacing:-.01em}
+.ht h1{font-size:var(--sd);line-height:1.16;font-weight:900;letter-spacing:0}
 .ht h1 .line{display:block}
 .ht .sub{margin-top:18px;max-width:30rem;line-height:1.75}
-.cue{bottom:10px;padding-block:8px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:600;text-decoration:none;transition:color .24s}
+.cue{bottom:10px;padding-inline:24px;padding-block:8px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:600;text-decoration:none;transition:color .24s}
 .cue:focus-visible{color:var(--w);outline:2px solid var(--cop);outline-offset:2px}
 /* collections: composed pairs, not a list */
-.cl{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.cl{display:grid;grid-template-columns:1.18fr .82fr;gap:0}
+.cl+.cl{grid-template-columns:.82fr 1.18fr}
 .cl li{position:relative;min-width:0}
-.cl img{height:34vh}
-.cl .cap{padding:12px 14px 0}
-.cl h3{font-size:15px;line-height:1.5;font-weight:600}
-.cl p{margin-top:4px;font-size:12.5px;line-height:1.65;color:#3A322A}
+.cl img{height:40vh}
+.cl .cap{padding:16px 16px 0}
+.cl h3{font-size:20px;line-height:1.5;font-weight:600}
+.tm,.lb{font-weight:500}
+.cl p{margin-top:8px;font-size:12.5px;line-height:1.65;font-weight:400}
 .cl li:first-child .cap{padding-inline-start:24px}
 .cl li:last-child .cap{padding-inline-end:24px}
-.cl .typo{min-height:34vh;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 16px 0 24px}
+.cl .typo{display:flex;flex-direction:column;justify-content:flex-start;padding:24px 16px 0 24px}
 .cl .typo h3{font-size:20px}
-.cl--pair{margin-top:56px;padding:0 24px}
-.cl--pair li+li{padding-inline-start:18px}
-.cl--pair h3{font-size:22px;font-weight:900}
-.cl--pair p{margin-top:6px;color:#3A322A}
+.cl--pair{margin-top:48px;padding:0 24px;grid-template-columns:1fr 1fr}
+.cl--pair li+li{padding-inline-start:16px}
+.cl--pair h3{font-size:20px;font-weight:600}
+.cl--pair p{margin-top:8px}
 .cl--solo{margin-top:40px}
 .cl--solo li{grid-column:1/-1}
 .cl--solo img{height:64vh}
 .cl--solo .cap{max-width:36rem}
-.pq{font-size:var(--sh);line-height:1.3;font-weight:900}
+.pq{font-size:var(--sh);line-height:1.3;font-weight:700}
 footer{background:var(--ink);padding:64px 24px}
 .fi{max-width:1102px;margin-inline:auto}
 .fb{color:var(--lim);font-size:var(--sn);line-height:1.4;font-weight:600}
@@ -96,15 +99,15 @@ footer{padding-block:96px}.op{padding-bottom:48px}.cl img{height:52vh}.cl--solo 
 /* motion: one distinct behaviour per moment */
 .mon .rc{opacity:0;transform:translateY(16px);transition:opacity .76s var(--e),transform .76s var(--e);transition-delay:calc(var(--i,0)*110ms)}
 .mon .in .rc{opacity:1;transform:none}
-.mon [data-motion=dawn] .rc{transform:translateY(30px);transition-duration:1.15s;transition-delay:calc(var(--i,0)*160ms)}
-.mon [data-motion=draw] .tm{opacity:0;transform:translateX(28px);transition:opacity .9s var(--e),transform .9s var(--e)}
+.mon [data-motion=dawn] .rc{transform:translateY(24px);transition-duration:.9s;transition-delay:calc(var(--i,0)*160ms)}
+.mon [data-motion=draw] .tm{opacity:0;transform:translateX(24px);transition:opacity .9s var(--e),transform .9s var(--e)}
 .mon [data-motion=draw].in .tm{opacity:1;transform:none}
 .mon [data-motion=stagger] .rc{transition-delay:calc(var(--i,0)*190ms)}
 .mon [data-motion=warm] .rc{transform:translateX(22px)}
-.mon [data-motion=night] .rc{transform:translateY(26px);transition-duration:1.05s;transition-delay:calc(120ms + var(--i,0)*130ms)}
+.mon [data-motion=night] .rc{transform:translateY(24px);transition-duration:.9s;transition-delay:calc(120ms + var(--i,0)*130ms)}
 .mon [data-motion=colour] .rc{transform:translateX(-22px)}
 .mon [data-motion=warm].in .rc,.mon [data-motion=colour].in .rc{transform:none}
-.mon [data-motion=silence] figure img{opacity:.5;transition:opacity 1.2s var(--e)}
+.mon [data-motion=silence] figure img{opacity:.5;transition:opacity .9s var(--e)}
 .mon [data-motion=silence].in figure img{opacity:1}
 .mon [data-motion=silence] .rc{transform:translateY(-14px)}
 .mon [data-motion=silence].in .rc{transform:none}
@@ -127,8 +130,8 @@ html{scroll-behavior:auto}
 <figure class="ps"><img src="assets/hero.webp" alt="أواني شاي ونحاس على صينية، وضوء عصر وظلال على حجر"></figure>
 <p class="br">أنالوج — القاهرة</p>
 <div class="ht">
-<h1><span class="line">أشياء وعطر وغرف</span><span class="line">مصنوعة باليد</span></h1>
-<p class="sub">في القاهرة، استوديو تصميم في مصر حيث يلبس التقليد شكلًا جديدًا.</p>
+<h1><span class="line">أشياء وعطر وغرف</span><span class="line">مصنوعة باليد</span><span class="line">في القاهرة</span></h1>
+<p class="sub">استوديو تصميم في مصر، حيث يلبس التقليد شكلًا جديدًا.</p>
 </div>
 <a class="cue" href="#day">اليوم، كما في البيت</a>
 </header>
@@ -147,7 +150,7 @@ html{scroll-behavior:auto}
 </article>
 <article class="mo">
 <figure class="ps ph-88">
-<img src="assets/0730.webp" alt="طاولة صباح: قوارير زجاجية وشاي وفين وحلوى على حجر رمادي" loading="lazy">
+<img src="assets/0730.webp" alt="طاولة صباح: قوارير زجاجية وشاي وتين وحلوى على حجر رمادي" loading="lazy">
 <figcaption class="op op--l op--n">
 <time class="tm" datetime="07:30" dir="ltr">07:30</time>
 <h2 class="mh">القهوة</h2>
@@ -191,7 +194,7 @@ html{scroll-behavior:auto}
 </article>
 <article class="mo">
 <figure class="ph-88">
-<img src="assets/2200.webp" alt="ستة تماثيل فرس نهر مزججة ملونة على أرضية مغرة دافئة" loading="lazy">
+<img src="assets/2200.webp" alt="تماثيل فرس نهر مزججة ملونة على أرضية مغرة دافئة" loading="lazy">
 </figure>
 <div class="mt mt--l">
 <time class="tm" datetime="22:00" dir="ltr">22:00</time>
@@ -246,7 +249,7 @@ html{scroll-behavior:auto}
 <img src="assets/studio-portrait.webp" alt="المؤسس واقف بجانب جدار برونزي داكن في الخارج" loading="lazy">
 <figcaption class="op op--l"><blockquote class="pq"><p>«المصمّم جرّاح بحساسية شاعر.»</p></blockquote></figcaption>
 </figure>
-<figure class="ph-64"><img src="assets/studio-team.webp" alt="فريق من عشرة أشخاص بالأسود واقفون معًا في فناء" loading="lazy"></figure>
+<figure class="ph-64"><img src="assets/studio-team.webp" alt="فريق أنالوج بالأسود واقفون معًا في فناء" loading="lazy"></figure>
 <div class="tb tb--l tb--n">
 <p>صغيرة عن قصد. مصممون وورشة والناس الذين يحملون القطعة من الرسم إلى بابك. صغيرة بما يكفي أن من يردّ على رسالتك قد حمل القطعة بيده، وكبيرة بما يكفي لتؤثّث فندقًا.</p>
 <p>جزء من عائد كل تمثال تاوريت يذهب إلى مؤسسة بناتي.</p>
@@ -298,6 +301,7 @@ observer.unobserve(entry.target);
 moments.forEach(function(m){observer.observe(m);});
 document.querySelectorAll(".collections figure,.studio figure,.visit figure,.cl,.tb.rv,.fi.rv").forEach(function(el){observer.observe(el);});
 }
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
 var hero=document.querySelector(".hero"),heroImg=document.querySelector(".hero img"),ticking=false;
 var update=function(){
 ticking=false;
