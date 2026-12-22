@@ -4,264 +4,140 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أنالوج — القاهرة</title>
-<style>
-@font-face{font-family:"Vazirmatn";font-weight:400;font-display:swap;src:url("assets/fonts/Vazirmatn-Regular.woff2") format("woff2")}
-@font-face{font-family:"Vazirmatn";font-weight:500;font-display:swap;src:url("assets/fonts/Vazirmatn-Medium.woff2") format("woff2")}
-@font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url("assets/fonts/Vazirmatn-Bold.woff2") format("woff2")}
-@font-face{font-family:"Vazirmatn";font-weight:900;font-display:swap;src:url("assets/fonts/Vazirmatn-Black.woff2") format("woff2")}
-:root{--font:"Vazirmatn","Segoe UI",Tahoma,Arial,sans-serif;--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:40px;--sh:30px;--sn:20px;--sb:16px;--sc:12.5px;--st:20px;--ease:cubic-bezier(0.4,0,0.2,1);--ease-out:cubic-bezier(0.22,1,0.36,1);--dur-micro:240ms;--dur-reveal:760ms;--dur-photo:900ms}
-,::before,::after{box-sizing:border-box}
-html,body{overflow-x:hidden}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--lim);color:var(--ink);font-family:var(--font);font-size:var(--sb);line-height:1.9}
-h1,h2,h3,p,ul,figure,blockquote{margin:0}
-ul{padding:0;list-style:none}
-a{color:inherit}
-img{display:block;width:100%;height:100%;object-fit:cover}
-figure{margin:0;width:100vw;position:relative;overflow:hidden;background:var(--sto)}
-time{font-feature-settings:"tnum";letter-spacing:.08em}
-h2{font-size:var(--sh);line-height:1.25;font-weight:700}
-.time{display:block;font-size:var(--st);line-height:1.6;font-weight:500;letter-spacing:.08em}
-.label{display:block;font-size:var(--sc);line-height:1.6;font-weight:500}
-.sentence{font-size:var(--sb);line-height:1.9}
-.moment-title,.on-photo .label,.moment-text .label,.on-photo .sentence,.moment-text .sentence{margin-top:8px}
-.ph-54{height:54vh}.ph-64{height:64vh}.ph-66{height:66vh}.ph-72{height:72vh}.ph-76{height:76vh}.ph-84{height:84vh}.ph-88{height:88vh}.ph-92{height:92vh}.ph-100{height:100vh}
-.photo-scrim::after{content:"";position:absolute;inset-inline:0;bottom:0;height:55%;background:linear-gradient(to top,rgba(20,17,13,.7),rgba(20,17,13,0));pointer-events:none}
-/ Photograph-to-ground meeting: a 64px fade into the following ground, no hard cut. */
-.meet-limestone::before,.meet-stone::before{content:"";position:absolute;inset-inline:0;bottom:0;height:64px;z-index:1;pointer-events:none}
-.meet-limestone::before{background:linear-gradient(to bottom,rgba(243,239,231,0),var(--lim))}
-.meet-stone::before{background:linear-gradient(to bottom,rgba(217,211,199,0),var(--sto))}
-.on-photo{position:absolute;inset-inline:0;bottom:0;z-index:2;max-width:1102px;margin-inline:auto;padding:0 24px 32px;color:var(--w)}
-.on-photo .time,.on-photo .label{color:var(--sto)}
-.on-photo--left{text-align:left}
-.on-photo--top{top:24px;bottom:auto;padding-bottom:0;color:var(--ink)}
-.on-photo--top .time,.on-photo--top .label{color:var(--cop)}
-.text-block,.moment-text{max-width:1102px;margin-inline:auto;padding:64px 24px}
-.text-block h2+p,.text-block p+p{margin-top:16px}
-.moment-text .time,.moment-text .label{color:var(--cop)}
-.moment-text--stone{background:var(--sto)}
-.moment-text--limestone{background:var(--lim)}
-.moment-text--indent{padding-inline-start:48px}
-.moment-text--left{text-align:left}
-.hero{position:relative;width:100vw;height:100vh;height:100svh;background:var(--ink)}
-.hero figure{height:100%}
-.brand{position:absolute;top:24px;inset-inline:0;z-index:2;max-width:1102px;margin-inline:auto;padding-inline:24px;color:var(--w);font-size:var(--sn);line-height:1.4;font-weight:700}
-.hero-text{position:absolute;inset-inline:0;bottom:48px;z-index:2;max-width:1102px;margin-inline:auto;padding-inline:24px;color:var(--w)}
-.hero-text h1{font-size:var(--sd);line-height:1.15;font-weight:900}
-.hero-text h1 .line{display:block}
-.hero-text .sub{margin-top:16px;font-size:var(--sb);line-height:1.9}
-.scroll-cue{position:absolute;bottom:8px;inset-inline:0;z-index:2;max-width:1102px;margin-inline:auto;padding:8px 24px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:500;text-decoration:none;transition:color var(--dur-micro) var(--ease),transform var(--dur-micro) var(--ease),opacity var(--dur-micro) var(--ease)}
-.scroll-cue:hover,.scroll-cue:focus-visible{color:var(--w);transform:translateY(2px)}
-.scroll-cue:active{opacity:.75}
-.scroll-cue:focus-visible{outline:2px solid var(--cop);outline-offset:2px}
-.day,.collections,.studio,.visit{background:var(--lim)}
-.moment--1900 .moment-title{font-size:44px;line-height:1.15}
-.collections-line{margin-top:16px}
-.collection-list{margin-top:48px}
-.collection-list li+li{margin-top:32px}
-.collection-list h3{font-size:var(--sn);line-height:1.4;font-weight:700}
-.collection-list h3+p{margin-top:8px}
-.studio .pull-quote{font-size:var(--sh);line-height:1.25;font-weight:700}
-.visit .text-block{padding-bottom:96px}
-footer{background:var(--ink);min-height:28vh;padding:64px 24px}
-.footer-inner{max-width:1102px;margin-inline:auto}
-.footer-brand{color:var(--lim);font-size:var(--sn);line-height:1.4;font-weight:700}
-.footer-concept{margin-top:16px;color:var(--sto);font-size:var(--sc);line-height:1.6}
-.footer-year{margin-top:8px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:500;letter-spacing:.14em}
-@media(min-width:768px){:root{--sd:72px;--sh:40px;--sn:24px;--sb:18px;--sc:13px}h2{line-height:1.2}.hero-text h1{line-height:1.1}.text-block,.moment-text{padding-top:96px;padding-bottom:96px}footer{padding-top:96px;padding-bottom:96px}.on-photo{padding-bottom:48px}}
-
-/* Motion. Hidden states exist only under html.motion-on, added by JS
-only when IntersectionObserver exists and motion is allowed. */
-.motion-on .hero img{transform:scale(1.14);will-change:transform}
-.motion-on .reveal-child{opacity:0;transform:translateY(16px);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out),letter-spacing var(--dur-reveal) var(--ease-out);transition-delay:calc(var(--i,0)110ms)}
-.motion-on .is-in .reveal-child,.motion-on .reveal-child.is-in{opacity:1;transform:none}
-/ Time markers: tracking settles from .02em to .08em as the hour arrives. No counting, no tick. /
-.motion-on .moment .time{letter-spacing:.02em}
-.motion-on .moment.is-in .time{letter-spacing:.08em}
-.motion-on .moment figure img,.motion-on .collections figure img,.motion-on .studio figure img,.motion-on .visit figure img{transform:scale(1.06);transition:transform var(--dur-photo) var(--ease-out),filter var(--dur-photo) var(--ease-out),opacity var(--dur-photo) var(--ease-out)}
-.motion-on .moment.is-in figure img,.motion-on figure.is-in img{transform:scale(1);filter:none;opacity:1}
-/ Lazy-image settle: JS marks only images not yet decoded. */
-.motion-on img.img-pending{opacity:0}
-.motion-on img.img-settled{opacity:1;transition:opacity var(--dur-micro) var(--ease)}
-.motion-on [data-motion="dawn"] figure img{filter:brightness(.78) saturate(.85)}
-.motion-on [data-motion="draw"] figure img{transform:none}
-.motion-on [data-motion="draw"] .time{opacity:0;transform:translateX(24px);clip-path:inset(0 0 0 100%);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out),clip-path var(--dur-reveal) var(--ease-out),letter-spacing var(--dur-reveal) var(--ease-out)}
-.motion-on [data-motion="draw"].is-in .time{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
-.motion-on [data-motion="stagger"] figure img{filter:brightness(.9)}
-.motion-on [data-motion="warm"] figure img{filter:brightness(.92) saturate(.75) sepia(.18)}
-.motion-on [data-motion="warm"] .reveal-child{transform:translateX(20px)}
-.motion-on [data-motion="warm"].is-in .reveal-child{transform:none}
-.motion-on [data-motion="night"] figure img{filter:brightness(.62) saturate(.9)}
-.motion-on [data-motion="night"] .reveal-child{transform:translateY(24px);transition-delay:calc(260ms + var(--i,0)*140ms)}
-.motion-on [data-motion="colour"] figure img{filter:saturate(.35) brightness(.94)}
-.motion-on [data-motion="colour"] .reveal-child{transform:translateX(-20px)}
-.motion-on [data-motion="colour"].is-in .reveal-child{transform:none}
-.motion-on [data-motion="silence"] figure img{transform:none;opacity:.55}
-.motion-on [data-motion="silence"].is-in figure img{opacity:1}
-.motion-on [data-motion="silence"] .reveal-child{transform:translateY(-12px)}
-.motion-on [data-motion="silence"].is-in .reveal-child{transform:none}
-.motion-on .collection-list li{opacity:0;transform:translateY(14px);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out);transition-delay:calc(var(--i,0)90ms)}
-.motion-on .collection-list.is-in li{opacity:1;transform:none}
-.motion-on .text-block.reveal,.motion-on .footer-inner.reveal{opacity:0;transform:translateY(14px);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out)}
-.motion-on .text-block.reveal.is-in,.motion-on .footer-inner.reveal.is-in{opacity:1;transform:none}
-.motion-on .pull-quote{opacity:0;transform:translateY(18px);transition:opacity var(--dur-photo) var(--ease-out) 200ms,transform var(--dur-photo) var(--ease-out) 200ms}
-.motion-on figure.is-in .pull-quote{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-,::before,::after{transition:none!important;animation:none!important}
-.motion-on .hero img,.motion-on .moment figure img,.motion-on .collections figure img,.motion-on .studio figure img,.motion-on .visit figure img{transform:none!important;filter:none!important;opacity:1!important}
-.motion-on .reveal-child,.motion-on .collection-list li,.motion-on .text-block.reveal,.motion-on .footer-inner.reveal,.motion-on .pull-quote,.motion-on [data-motion="draw"] .time{opacity:1!important;transform:none!important;clip-path:none!important}
-.motion-on .moment .time{letter-spacing:.08em!important}
-}
-</style>
-</head>
+<style>@font-face{font-family:Vazirmatn;font-weight:400;font-display:swap;src:url(assets/fonts/Vazirmatn-Regular.woff2)format("woff2")}@font-face{font-family:Vazirmatn;font-weight:500;font-display:swap;src:url(assets/fonts/Vazirmatn-Medium.woff2)format("woff2")}@font-face{font-family:Vazirmatn;font-weight:600;font-display:swap;src:url(assets/fonts/Vazirmatn-SemiBold.woff2)format("woff2")}@font-face{font-family:Vazirmatn;font-weight:700;font-display:swap;src:url(assets/fonts/Vazirmatn-Bold.woff2)format("woff2")}:root{--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:40px;--sh:30px;--sn:20px;--sb:16px;--sc:12.5px;--e:cubic-bezier(.22,1,.36,1)}*,::before,::after{box-sizing:border-box}html,body{overflow-x:hidden}html{scroll-behavior:smooth}body{margin:0;background:var(--lim);color:var(--ink);font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-size:var(--sb);line-height:1.9}h1,h2,h3,p,ul,figure,blockquote{margin:0}ul{padding:0;list-style:none}img{display:block;width:100%;height:100%;object-fit:cover}figure{width:100vw;position:relative;overflow:hidden;background:var(--sto)}time{letter-spacing:.08em}h2{font-size:var(--sh);line-height:1.25;font-weight:700}.tm,.lb{display:block;font-size:var(--sc);line-height:1.6;font-weight:500}.mh,.lb,.se{margin-top:8px}.ph-64{height:64vh}.ph-66{height:66vh}.ph-88{height:88vh}.ph-100{height:100vh}.ps::after{content:"";position:absolute;inset-inline:0;bottom:0;height:55%;background:linear-gradient(to top,rgba(20,17,13,.7),rgba(20,17,13,0))}.op{position:absolute;inset-inline:0;bottom:0;z-index:2;max-width:1102px;margin-inline:auto;padding:0 24px 32px;color:var(--w)}.op .se{max-width:38rem}.op--l{text-align:left}.op--l .se{margin-inline-start:auto}.tb,.mt{padding:64px 24px}.tb>,.mt>{max-width:38rem}.tb--n>{max-width:32rem}.tb--i,.mt--i{padding-inline-start:48px}.tb--l,.mt--l{text-align:left}.tb--l>,.mt--l>{margin-inline-start:auto}.tb h2+p,.tb p+p{margin-top:16px}.mt .tm,.mt .lb{color:var(--cop)}.mt--st{background:var(--sto)}.hero{position:relative;width:100vw;height:100svh;background:var(--ink)}.hero figure{height:100%}.hero img{height:calc(100% + 64px);margin-top:-32px}.br,.ht,.cue{position:absolute;inset-inline:0;z-index:2;max-width:1102px;margin-inline:auto;padding-inline:24px;color:var(--w)}.br{top:24px;font-size:var(--sn);line-height:1.4;font-weight:700}.ht{bottom:48px}.ht h1{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-size:var(--sd);line-height:1.15;font-weight:900}.ht h1 .line{display:block;white-space:normal}.ht .sub{margin-top:16px;max-width:38rem}.cue{bottom:8px;padding-block:8px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:500;text-decoration:none;transition:color .24s,transform .24s}.cue:focus-visible{color:var(--w)}.cue:focus-visible{outline:2px solid var(--cop);outline-offset:2px}.cl{margin-top:48px}.tb>.cl:first-child{margin-top:0}.cl li+li{margin-top:32px}.cl h3{font-size:var(--sn);line-height:1.4;font-weight:600}.cl h3+p{margin-top:8px}.pq{font-size:var(--sh);line-height:1.25;font-weight:700}footer{background:var(--ink);padding:64px 24px}.fi{max-width:1102px;margin-inline:auto}.fb{color:var(--lim);font-size:var(--sn);line-height:1.4;font-weight:700}.fc{margin-top:16px;max-width:38rem;color:var(--sto);font-size:var(--sc);line-height:1.6}.fy{margin-top:8px;color:var(--sto);font-size:var(--sc);line-height:1.6;font-weight:500;letter-spacing:.14em}@media(min-width:768px){:root{--sd:72px;--sh:40px;--sn:24px;--sb:18px;--sc:13px}h2{line-height:1.2}.ht h1{line-height:1.1}.tb,.mt{padding-block:96px;padding-inline:max(24px,calc((100vw - 1102px)/2))}.tb--i,.mt--i{padding-inline-start:calc(max(24px,calc((100vw - 1102px)/2)) + 48px)}footer{padding-block:96px}.op{padding-bottom:48px}}.mon .rc{opacity:0;transform:translateY(16px);transition:opacity .76s var(--e),transform .76s var(--e),letter-spacing .76s var(--e);transition-delay:calc(var(--i,0)*110ms)}.mon .in .rc{opacity:1;transform:none}.mon .mo .tm{letter-spacing:.02em}.mon .mo.in .tm{letter-spacing:.08em}.mon img.ip{opacity:0}.mon img.idn{opacity:1;transition:opacity .24s}.mon [data-motion=draw] .tm{opacity:0;transform:translateX(24px)}.mon [data-motion=draw].in .tm{opacity:1;transform:none}.mon [data-motion=warm] .rc{transform:translateX(20px)}.mon [data-motion=night] .rc{transform:translateY(24px);transition-delay:calc(260ms + var(--i,0)*140ms)}.mon [data-motion=colour] .rc{transform:translateX(-20px)}.mon [data-motion=warm].in .rc,.mon [data-motion=colour].in .rc{transform:none}.mon [data-motion=silence] figure img{opacity:.55;transition:opacity .9s var(--e)}.mon [data-motion=silence].in figure img{opacity:1}.mon [data-motion=silence] .rc{transform:translateY(-12px)}.mon [data-motion=silence].in .rc{transform:none}.mon .cl li{opacity:0;transform:translateY(14px);transition:opacity .76s var(--e),transform .76s var(--e);transition-delay:calc(var(--i,0)90ms)}.mon .cl.in li{opacity:1;transform:none}.mon .tb.rv,.mon .fi.rv{opacity:0;transform:translateY(14px);transition:opacity .76s var(--e),transform .76s var(--e)}.mon .tb.rv.in,.mon .fi.rv.in{opacity:1;transform:none}.mon .pq{opacity:0;transform:translateY(18px);transition:opacity .9s var(--e) .2s,transform .9s var(--e) .2s}.mon figure.in .pq{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto},::before,::after{transition:none!important}.mon .rc,.mon .cl li,.mon .tb.rv,.mon .fi.rv,.mon .pq,.mon [data-motion=draw] .tm{opacity:1!important;transform:none!important}.mon [data-motion=silence] figure img{opacity:1!important}.mon .mo .tm{letter-spacing:.08em!important}}</style>
 <body>
 <header class="hero">
-<figure class="photo-scrim"><img src="assets/hero.webp" alt="أواني شاي ونحاس على صينية، وضوء عصر وظلال على حجر"></figure>
-<p class="brand">أنالوج — القاهرة</p>
-<div class="hero-text">
+<figure class="ps"><img src="assets/hero.webp" alt="أواني شاي ونحاس على صينية، وضوء عصر وظلال على حجر"></figure>
+<p class="br">أنالوج — القاهرة</p>
+<div class="ht">
 <h1><span class="line">أشياء وعطر وغرف</span><span class="line">مصنوعة باليد</span><span class="line">في القاهرة</span></h1>
 <p class="sub">استوديو تصميم في مصر، حيث يلبس التقليد شكلًا جديدًا.</p>
 </div>
-<a class="scroll-cue" href="#day">اليوم، كما في البيت</a>
+<a class="cue" href="#day">اليوم، كما في البيت</a>
 </header>
 <main>
 <section class="day" id="day" aria-label="اليوم، كما في البيت">
-<article class="moment moment--0540">
-<figure class="photo-scrim ph-88">
+<article class="mo">
+<figure class="ps ph-88">
 <img src="assets/0540.webp" alt="أطباق ألابستر وهاون حجري على حجر جيري رمادي" loading="lazy">
-<figcaption class="on-photo">
-<time class="time" datetime="05:40" dir="ltr">05:40</time>
-<h2 class="moment-title">أول ضوء</h2>
-<span class="label">الشفافية</span>
-<p class="sentence">ألابستر مقطوع رقيقًا حتى يضيء، يلتقط أول ضوء قبل أن يستيقظ البيت.</p>
+<figcaption class="op">
+<time class="tm" datetime="05:40" dir="ltr">05:40</time>
+<h2 class="mh">أول ضوء</h2>
+<span class="lb">الشفافية</span>
+<p class="se">ألابستر مقطوع رقيقًا حتى يضيء، يلتقط أول ضوء قبل أن يستيقظ البيت.</p>
 </figcaption>
 </figure>
 </article>
-<article class="moment moment--0730">
-<figure class="ph-72 meet-limestone">
-<img src="assets/0730.webp" alt="جرس زجاجي وصينية نحاسية وكوب شاي على طاولة حجرية فاتحة" loading="lazy">
-</figure>
-<div class="moment-text moment-text--limestone">
-<time class="time" datetime="07:30" dir="ltr">07:30</time>
-<h2 class="moment-title">القهوة</h2>
-<span class="label">نو</span>
-<p class="sentence">يبدأ الصباح بشيء دافئ، وشيء حلو، وطاولة معدّة لواحد.</p>
+<article class="mo">
+<div class="mt">
+<time class="tm" datetime="07:30" dir="ltr">07:30</time>
+<h2 class="mh">القهوة</h2>
+<span class="lb">نو</span>
+<p class="se">يبدأ الصباح بشيء دافئ، وشيء حلو، وطاولة معدّة لواحد.</p>
 </div>
 </article>
-<article class="moment moment--1300">
-<figure class="photo-scrim ph-100">
+<article class="mo">
+<figure class="ps ph-100">
 <img src="assets/1300.webp" alt="أواني نحاس وستانلس مع تين وسكين على خشب داكن" loading="lazy">
-<figcaption class="on-photo on-photo--left">
-<time class="time" datetime="13:00" dir="ltr">13:00</time>
-<h2 class="moment-title">الطاولة</h2>
-<span class="label">ميتيورايت · إيتيرو</span>
-<p class="sentence">ميتيورايت من الستانلس ستيل، وإيتيرو من الستونوير: مطفي حيث يلمع المعدن. مادتان مختلفتان، وطاولة واحدة، ودرس في التضاد.</p>
+<figcaption class="op op--l">
+<time class="tm" datetime="13:00" dir="ltr">13:00</time>
+<h2 class="mh">الطاولة</h2>
+<span class="lb">ميتيورايت · إيتيرو</span>
+<p class="se">ميتيورايت من الستانلس ستيل، وإيتيرو من الستونوير: مطفي حيث يلمع المعدن. مادتان مختلفتان، وطاولة واحدة، ودرس في التضاد.</p>
 </figcaption>
 </figure>
 </article>
-<article class="moment moment--1630">
-<figure class="ph-76 meet-stone">
-<img src="assets/1630.webp" alt="أواني نحاس ونحاس أصفر بضوء دافئ منعكس على سطح داكن" loading="lazy">
-</figure>
-<div class="moment-text moment-text--stone moment-text--indent">
-<time class="time" datetime="16:30" dir="ltr">16:30</time>
-<h2 class="moment-title">يتغيّر الضوء</h2>
-<span class="label">كو · نحاس</span>
-<p class="sentence">مع تغيّر ضوء العصر، يأخذ النحاس الختم أعمق من أي معدن آخر. والنحاس الأصفر مُنير: مطرقة للشوكولاتة أو حامل للبخور.</p>
+<article class="mo">
+<div class="mt mt--st mt--i">
+<time class="tm" datetime="16:30" dir="ltr">16:30</time>
+<h2 class="mh">يتغيّر الضوء</h2>
+<span class="lb">كو · نحاس</span>
+<p class="se">مع تغيّر ضوء العصر، يأخذ النحاس الختم أعمق من أي معدن آخر. والنحاس الأصفر مُنير: مطرقة للشوكولاتة أو حامل للبخور.</p>
 </div>
 </article>
-<article class="moment moment--1900">
-<figure class="photo-scrim ph-100">
-<img src="assets/1900.webp" alt="ضوء كهرماني عبر ثنية قماش" loading="lazy">
-<figcaption class="on-photo">
-<time class="time" datetime="19:00" dir="ltr">19:00</time>
-<h2 class="moment-title">ليل</h2>
-<span class="label">عطور</span>
-<p class="sentence">نهار هو النهار، وليل هو الليل. ليل: توابل، وتراب، ودفء ينتهي حلوًا. وحين يخفت النهار وتُضاء المصابيح، يغيّر بيت أنالوج رائحته.</p>
+<article class="mo">
+<figure class="ps ph-100">
+<img src="assets/1630.webp" alt="أواني نحاس ونحاس أصفر في ضوء دافئ منعكس على سطح داكن" loading="lazy">
+<figcaption class="op">
+<time class="tm" datetime="19:00" dir="ltr">19:00</time>
+<h2 class="mh">ليل</h2>
+<span class="lb">عطور</span>
+<p class="se">نهار هو النهار، وليل هو الليل. ليل: توابل، وتراب، ودفء ينتهي حلوًا. وحين يخفت النهار وتُضاء المصابيح، يغيّر بيت أنالوج رائحته.</p>
 </figcaption>
 </figure>
 </article>
-<article class="moment moment--2200">
-<figure class="ph-84 meet-limestone">
+<article class="mo">
+<figure class="ph-88">
 <img src="assets/2200.webp" alt="ستة تماثيل فرس نهر مزججة ملونة على أرضية مغرة دافئة" loading="lazy">
 </figure>
-<div class="moment-text moment-text--limestone moment-text--left">
-<time class="time" datetime="22:00" dir="ltr">22:00</time>
-<h2 class="moment-title">عند الباب</h2>
-<span class="label">تاوريت</span>
-<p class="sentence">أشياء تحرس أنالوج منذ آلاف السنين. تاوريت تحرس البيت المصري، وتحرس نفسها في البازلت والفايبرجلاس والرخام.</p>
+<div class="mt mt--l">
+<time class="tm" datetime="22:00" dir="ltr">22:00</time>
+<h2 class="mh">عند الباب</h2>
+<span class="lb">تاوريت</span>
+<p class="se">أشياء تحرس أنالوج منذ آلاف السنين. تاوريت تحرس البيت المصري، وتحرس نفسها في البازلت والفايبرجلاس والرخام.</p>
 </div>
 </article>
-<article class="moment moment--0030">
-<figure class="ph-92">
+<article class="mo">
+<figure class="ps ph-88">
 <img src="assets/0030.webp" alt="بياضات بيضاء في ضوء نهار ناعم" loading="lazy">
-<figcaption class="on-photo on-photo--top">
-<time class="time" datetime="00:30" dir="ltr">00:30</time>
-<h2 class="moment-title">النوم</h2>
-<span class="label">كتان</span>
-<p class="sentence">يهدأ البيت، ولا يبقى إلا القطن الطري ورائحة اللافندر.</p>
+<figcaption class="op">
+<time class="tm" datetime="00:30" dir="ltr">00:30</time>
+<h2 class="mh">النوم</h2>
+<span class="lb">كتان</span>
+<p class="se">يهدأ البيت، ولا يبقى إلا القطن الطري ورائحة اللافندر.</p>
 </figcaption>
 </figure>
 </article>
 </section>
 <section class="collections" aria-labelledby="collections-title">
-<div class="text-block">
+<div class="tb">
 <h2 id="collections-title">المجموعات</h2>
-<p class="collections-line">كل قطعة متجذّرة في التاريخ، ومشكّلة للحاضر.</p>
-<ul class="collection-list">
+<p>كل قطعة متجذّرة في التاريخ، ومشكّلة للحاضر.</p>
+<ul class="cl">
 <li><h3>الشفافية</h3><p>ألابستر منحوت باليد، يمرّ الضوء من خلاله.</p></li>
 <li><h3>ميتيورايت</h3><p>حديد «معدن السماء» في صورة ستانلس ستيل مصقول.</p></li>
 </ul>
 </div>
-<figure class="ph-54 meet-limestone">
-<img src="assets/collection-meteorite.webp" alt="قطع ميتيورايت من الستانلس ستيل على خلفية سادة" loading="lazy">
-</figure>
-<div class="text-block">
-<ul class="collection-list">
+<figure class="ph-64"><img src="assets/collection-meteorite.webp" alt="قطع ميتيورايت من الستانلس ستيل على خلفية سادة" loading="lazy"></figure>
+<div class="tb tb--i">
+<ul class="cl">
 <li><h3>إيتيرو</h3><p>ستونوير، بين ديمومة الحجر والاستخدام اليومي.</p></li>
-<li><h3>كو</h3><p>نحاس، من أقدم معادن الإنسان، يحتفظ بالدفء ويبرد ببطء.</p></li>
 </ul>
 </div>
-<figure class="ph-72 meet-limestone">
-<img src="assets/collection-brass.webp" alt="قطع نحاس أصفر على خلفية سادة" loading="lazy">
-</figure>
-<div class="text-block">
-<ul class="collection-list">
+<figure class="ph-66"><img src="assets/collection-iteru.webp" alt="قطع إيتيرو من الستونوير على خلفية سادة" loading="lazy"></figure>
+<div class="tb">
+<ul class="cl">
+<li><h3>كو</h3><p>نحاس، من أقدم معادن الإنسان، يحتفظ بالدفء ويبرد ببطء.</p></li>
 <li><h3>نحاس أصفر</h3><p>دفء المعدن في أدوات الزينة والطقس والبيت.</p></li>
+</ul>
+</div>
+<figure class="ph-64"><img src="assets/collection-brass.webp" alt="قطع نحاس أصفر على خلفية سادة" loading="lazy"></figure>
+<div class="tb tb--l tb--n">
+<ul class="cl">
 <li><h3>نو</h3><p>من مياه «نون» الأولى التي خرج منها الخلق.</p></li>
 <li><h3>كتان</h3><p>بياضات ومنسوجات: ملمس وراحة وحضور هادئ.</p></li>
 </ul>
 </div>
-<figure class="ph-66 meet-limestone">
-<img src="assets/collection-iteru.webp" alt="قطع إيتيرو من الستونوير على خلفية سادة" loading="lazy">
-</figure>
 </section>
 <section class="studio" aria-labelledby="studio-title">
-<div class="text-block">
+<div class="tb">
 <h2 id="studio-title">الاستوديو</h2>
 <p>وُلدت أنالوج من ألكيمي، إحدى أبرز شركات التصميم في المنطقة، تعمل عند تقاطع التاريخ والتصميم.</p>
 <p><strong>كاريم ميختيجيان</strong> — مؤسس أنالوج وألكيمي. وُلد وتربّى في القاهرة، درس التصميم الداخلي والسينوغرافيا في باريس، وأسّس ديسيلك في باريس عام ١٩٩٣، ثم ألكيمي في القاهرة عام ١٩٩٧.</p>
 </div>
-<figure class="photo-scrim ph-88">
+<figure class="ps ph-66">
 <img src="assets/studio-portrait.webp" alt="المؤسس واقف بجانب جدار برونزي داكن في الخارج" loading="lazy">
-<figcaption class="on-photo">
-<blockquote class="pull-quote"><p>«المصمّم جرّاح بحساسية شاعر.»</p></blockquote>
-</figcaption>
+<figcaption class="op"><blockquote class="pq"><p>«المصمّم جرّاح بحساسية شاعر.»</p></blockquote></figcaption>
 </figure>
-<figure class="ph-64 meet-limestone">
-<img src="assets/studio-team.webp" alt="فريق من عشرة أشخاص بالأسود واقفون معًا في فناء" loading="lazy">
-</figure>
-<div class="text-block">
+<figure class="ph-64"><img src="assets/studio-team.webp" alt="فريق من عشرة أشخاص بالأسود واقفون معًا في فناء" loading="lazy"></figure>
+<div class="tb tb--l tb--n">
 <p>صغيرة عن قصد. مصممون وورشة والناس الذين يحملون القطعة من الرسم إلى بابك. صغيرة بما يكفي أن من يردّ على رسالتك قد حمل القطعة بيده، وكبيرة بما يكفي لتؤثّث فندقًا.</p>
 <p>جزء من عائد كل تمثال تاوريت يذهب إلى مؤسسة بناتي.</p>
 </div>
 </section>
 <section class="visit" aria-labelledby="visit-title">
-<figure class="ph-64 meet-limestone">
-<img src="assets/studio-workshop.webp" alt="ركن ورشة: حوامل خشبية وأوعية وعود وغيتار" loading="lazy">
-</figure>
-<div class="text-block">
+<figure class="ph-64"><img src="assets/studio-workshop.webp" alt="ركن ورشة: حوامل خشبية وأوعية وعود وغيتار" loading="lazy"></figure>
+<div class="tb tb--i">
 <h2 id="visit-title">الزيارة</h2>
 <p>الورشة ليست محلًا. الزيارة بموعد.</p>
 <p>الردود بالبريد، عادة خلال يومي عمل.</p>
@@ -271,82 +147,53 @@ html{scroll-behavior:auto}
 </section>
 </main>
 <footer>
-<div class="footer-inner">
-<p class="footer-brand">أنالوج — القاهرة</p>
-<p class="footer-concept">صفحة مفهوم غير رسمية، أُعدّت دون أي مشاركة أو موافقة من أنالوج. الصور والنصوص من موقعهم.</p>
-<p class="footer-year"><time datetime="2026" dir="ltr">2026</time></p>
+<div class="fi">
+<p class="fb">أنالوج — القاهرة</p>
+<p class="fc">صفحة مفهوم غير رسمية، أُعدّت دون أي مشاركة أو موافقة من أنالوج. الصور والنصوص من موقعهم.</p>
+<p class="fy"><time datetime="2026" dir="ltr">2026</time></p>
 </div>
 </footer>
 <script>
 (function(){
 "use strict";
-var reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
-if(reduce.matches||!("IntersectionObserver" in window))return;
-var root=document.documentElement;
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;
 var behaviours=["dawn","draw","stagger","warm","night","colour","silence"];
-var moments=document.querySelectorAll(".moment");
-moments.forEach(function(moment,i){
-moment.dataset.motion=behaviours[i]||"stagger";
-moment.querySelectorAll(".time,.moment-title,.label,.sentence").forEach(function(part,j){
-part.classList.add("reveal-child");
+var moments=document.querySelectorAll(".mo");
+moments.forEach(function(m,i){
+m.dataset.motion=behaviours[i]||"stagger";
+m.querySelectorAll(".tm,.mh,.lb,.se").forEach(function(part,j){
+part.classList.add("rc");
 part.style.setProperty("--i",String(j));
 });
 });
-document.querySelectorAll(".collection-list").forEach(function(list){
+document.querySelectorAll(".cl").forEach(function(list){
 list.querySelectorAll("li").forEach(function(li,i){li.style.setProperty("--i",String(i));});
 });
-document.querySelectorAll(".collections .text-block,.studio .text-block,.visit .text-block,.footer-inner")
-.forEach(function(block){block.classList.add("reveal");});
-root.classList.add("motion-on");
-
-/* Lazy images: settle in on decode, never flash a grey block.
-Only images not yet complete are hidden; the hero is untouched. */
+document.querySelectorAll(".studio .tb,.visit .tb,.fi").forEach(function(b){b.classList.add("rv");});
+document.documentElement.classList.add("mon");
 document.querySelectorAll('img[loading="lazy"]').forEach(function(img){
 if(img.complete&&img.naturalWidth>0)return;
-img.classList.add("img-pending");
-var settle=function(){
-img.classList.remove("img-pending");
-img.classList.add("img-settled");
-};
-if(img.decode){
-img.decode().then(settle).catch(settle);
-}else{
-img.addEventListener("load",settle,{once:true});
-img.addEventListener("error",settle,{once:true});
-}
+img.classList.add("ip");
+var settle=function(){img.classList.remove("ip");img.classList.add("idn");};
+if(img.decode){img.decode().then(settle).catch(settle);}
+else{img.addEventListener("load",settle,{once:true});img.addEventListener("error",settle,{once:true});}
 });
-
 var observer=new IntersectionObserver(function(entries){
 entries.forEach(function(entry){
 if(!entry.isIntersecting)return;
-entry.target.classList.add("is-in");
+entry.target.classList.add("in");
 observer.unobserve(entry.target);
 });
 },{threshold:0.18,rootMargin:"0px 0px -6% 0px"});
 moments.forEach(function(m){observer.observe(m);});
-document.querySelectorAll(".collections figure,.studio figure,.visit figure,.collection-list,.text-block.reveal,.footer-inner.reveal")
-.forEach(function(el){observer.observe(el);});
-
-/* Safety net: one timer, fires once, then nothing is left running. */
-setTimeout(function(){
-document.querySelectorAll(".moment,.collections figure,.studio figure,.visit figure,.collection-list,.text-block.reveal,.footer-inner.reveal")
-.forEach(function(el){el.classList.add("is-in");});
-},4000);
-
-/* Hero parallax: the only scroll-driven layer, at most 8% travel.
-Paused while the tab is hidden; rAF-throttled passive listener. /
-var hero=document.querySelector(".hero");
-var heroImg=document.querySelector(".hero img");
-if(hero&&heroImg){
-var ticking=false;
+document.querySelectorAll(".collections figure,.studio figure,.visit figure,.cl,.tb.rv,.fi.rv").forEach(function(el){observer.observe(el);});
+var hero=document.querySelector(".hero"),heroImg=document.querySelector(".hero img"),ticking=false;
 var update=function(){
 ticking=false;
 if(document.hidden)return;
-var h=hero.offsetHeight;
 var y=window.scrollY||window.pageYOffset;
-if(y>h)return;
-var shift=Math.min(y0.08,h*0.08);
-heroImg.style.transform="translateY("+shift.toFixed(1)+"px) scale(1.14)";
+if(y>hero.offsetHeight)return;
+heroImg.style.transform="translateY("+Math.min(y*0.08,32).toFixed(1)+"px)";
 };
 window.addEventListener("scroll",function(){
 if(!ticking&&!document.hidden){ticking=true;requestAnimationFrame(update);}
@@ -355,7 +202,6 @@ document.addEventListener("visibilitychange",function(){
 if(!document.hidden)requestAnimationFrame(update);
 });
 update();
-}
 })();
 </script>
 </body>
