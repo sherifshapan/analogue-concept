@@ -60,6 +60,12 @@ h2{font-size:var(--sh);line-height:1.3;font-weight:900}
 .cl p{margin-top:4px;font-size:12.5px;line-height:1.65;color:#3A322A}
 .cl li:first-child .cap{padding-inline-start:24px}
 .cl li:last-child .cap{padding-inline-end:24px}
+.cl .typo{min-height:34vh;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 16px 0 24px}
+.cl .typo h3{font-size:20px}
+.cl--pair{margin-top:56px;padding:0 24px}
+.cl--pair li+li{padding-inline-start:18px}
+.cl--pair h3{font-size:22px;font-weight:900}
+.cl--pair p{margin-top:6px;color:#3A322A}
 .cl--solo{margin-top:40px}
 .cl--solo li{grid-column:1/-1}
 .cl--solo img{height:64vh}
@@ -151,7 +157,7 @@ html{scroll-behavior:auto}
 </article>
 <article class="mo">
 <figure class="ps ph-88">
-<img src="assets/1630.webp" alt="أواني نحاس ونحاس أصفر في ضوء دافئ منعكس على سطح داكن" loading="lazy">
+<img src="assets/warm.webp" alt="وعاءان معدنيان، أحدهمّا نحاس، على سطح أزرق داكن في ضوء جانبي" loading="lazy">
 <figcaption class="op op--l">
 <time class="tm" datetime="16:30" dir="ltr">16:30</time>
 <h2 class="mh">يتغيّر الضوء</h2>
@@ -162,7 +168,7 @@ html{scroll-behavior:auto}
 </article>
 <article class="mo">
 <figure class="ps ph-100">
-<img src="assets/night.webp" alt="وعاء أسود وأواني نحاس وتين أخضر على جدار رمادي داكن في ضوء خافت" loading="lazy">
+<img src="assets/night-room.webp" alt="غرفة طعام داكنة وطاولة طويلة ومصابيح مضاءة في المساء" loading="lazy">
 <figcaption class="op op--mid">
 <time class="tm" datetime="19:00" dir="ltr">19:00</time>
 <h2 class="mh">ليل</h2>
@@ -200,8 +206,7 @@ html{scroll-behavior:auto}
 <p>كل قطعة متجذّرة في التاريخ، ومشكّلة للحاضر.</p>
 </div>
 <ul class="cl">
-<li><figure><img src="assets/c-translucence.webp" alt="أطباق ألابستر رقيقة وأعشاب على حجر رمادي" loading="lazy"></figure>
-<div class="cap"><h3>الشفافية</h3><p>ألابستر منحوت باليد، يمرّ الضوء من خلاله.</p></div></li>
+<li><div class="typo"><h3>الشفافية</h3><p>ألابستر منحوت باليد، يمرّ الضوء من خلاله.</p></div></li>
 <li><figure><img src="assets/c-meteorite.webp" alt="قطع ميتيورايت من الستانلس ستيل على خلفية سادة" loading="lazy"></figure>
 <div class="cap"><h3>ميتيورايت</h3><p>حديد «معدن السماء» في صورة ستانلس ستيل مصقول.</p></div></li>
 </ul>
@@ -215,11 +220,9 @@ html{scroll-behavior:auto}
 <li><figure><img src="assets/c-brass.webp" alt="قطع نحاس أصفر على خلفية سادة" loading="lazy"></figure>
 <div class="cap"><h3>نحاس أصفر</h3><p>دفء المعدن في أدوات الزينة والطقس والبيت.</p></div></li>
 </ul>
-<ul class="cl">
-<li><figure><img src="assets/c-nu.webp" alt="قوارير زجاجية وتين على حجر" loading="lazy"></figure>
-<div class="cap"><h3>نو</h3><p>من مياه «نون» الأولى التي خرج منها الخلق.</p></div></li>
-<li><figure><img src="assets/c-bedsheets.webp" alt="وسائد وملاءات بيضاء في ضوء ناعم" loading="lazy"></figure>
-<div class="cap"><h3>كتان</h3><p>بياضات ومنسوجات: ملمس وراحة وحضور هادئ.</p></div></li>
+<ul class="cl cl--pair">
+<li><h3>نو</h3><p>من مياه «نون» الأولى التي خرج منها الخلق.</p></li>
+<li><h3>كتان</h3><p>بياضات ومنسوجات: ملمس وراحة وحضور هادئ.</p></li>
 </ul>
 </section>
 <section class="studio" aria-labelledby="studio-title">
