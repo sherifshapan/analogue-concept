@@ -9,7 +9,7 @@
 @font-face{font-family:"Vazirmatn";font-weight:500;font-display:swap;src:url("assets/fonts/Vazirmatn-Medium.woff2") format("woff2")}
 @font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url("assets/fonts/Vazirmatn-Bold.woff2") format("woff2")}
 @font-face{font-family:"Vazirmatn";font-weight:900;font-display:swap;src:url("assets/fonts/Vazirmatn-Black.woff2") format("woff2")}
-:root{--font:"Vazirmatn","Segoe UI",Tahoma,Arial,sans-serif;--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:46px;--sh:30px;--sn:20px;--sb:16px;--sc:12.5px;--st:20px;--ease:cubic-bezier(0.4,0,0.2,1);--ease-out:cubic-bezier(0.22,1,0.36,1);--dur-micro:240ms;--dur-reveal:760ms;--dur-photo:900ms}
+:root{--font:"Vazirmatn","Segoe UI",Tahoma,Arial,sans-serif;--ink:#14110D;--lim:#F3EFE7;--sto:#D9D3C7;--cop:#A9603A;--w:#fff;--sd:40px;--sh:30px;--sn:20px;--sb:16px;--sc:12.5px;--st:20px;--ease:cubic-bezier(0.4,0,0.2,1);--ease-out:cubic-bezier(0.22,1,0.36,1);--dur-micro:240ms;--dur-reveal:760ms;--dur-photo:900ms}
 ,::before,::after{box-sizing:border-box}
 html,body{overflow-x:hidden}
 html{scroll-behavior:smooth}
@@ -120,7 +120,7 @@ html{scroll-behavior:auto}
 <figure class="photo-scrim"><img src="assets/hero.webp" alt="أواني شاي ونحاس على صينية، وضوء عصر وظلال على حجر"></figure>
 <p class="brand">أنالوج — القاهرة</p>
 <div class="hero-text">
-<h1><span class="line">أشياء وعطر وغرف</span><span class="line">مصنوعة باليد في القاهرة</span></h1>
+<h1><span class="line">أشياء وعطر وغرف</span><span class="line">مصنوعة باليد</span><span class="line">في القاهرة</span></h1>
 <p class="sub">استوديو تصميم في مصر، حيث يلبس التقليد شكلًا جديدًا.</p>
 </div>
 <a class="scroll-cue" href="#day">اليوم، كما في البيت</a>
@@ -360,8 +360,3 @@ update();
 </script>
 </body>
 </html>
-
-Durations: 240ms, 760ms, 900ms. Easings: cubic-bezier(0.4,0,0.2,1) and cubic-bezier(0.22,1,0.36,1) — three durations, two curves in the whole file.
-Changed: scroll cue is now a real anchor with 240ms hover/focus/press feedback; photographs meet the following ground through a 64px gradient; time markers settle their numeral tracking from .02em to .08em on entry; lazy images fade in on decode; parallax pauses when the tab is hidden; fixed the broken ,::before selector, malformed CSS/JS comments, and the y0.08 syntax error that would have killed the script.
-Removed as gimmicky: the per-image will-change borrowing timer and its 1100ms timeout — a fourth duration doing no visible work.
-Known weakness: the collections photographs interrupt the list in a different order than the Role 1 spec (meteorite before brass, iteru closing), and the 64px ground fade will lighten the bottom of any dark photograph it sits on; both need a visual check against the real assets.
