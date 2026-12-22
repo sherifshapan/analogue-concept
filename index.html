@@ -16,6 +16,17 @@ body{margin:0;background:var(--lim);color:var(--ink);font-family:Vazirmatn,"Sego
 h1,h2,h3,p,ul,figure,figcaption,blockquote{margin:0}
 ul{padding:0;list-style:none}
 img{display:block;width:100%;height:100%;object-fit:cover}
+img[src$="0540.webp"]{object-position:50% 42%}
+img[src$="0730.webp"]{object-position:52% 38%}
+img[src$="1300.webp"]{object-position:50% 52%}
+img[src$="night-room.webp"]{object-position:50% 56%}
+img[src$="2200.webp"]{object-position:50% 54%}
+img[src$="0030.webp"]{object-position:50% 40%}
+img[src$="c-cu.webp"]{object-position:50% 46%}
+img[src$="c-iteru.webp"]{object-position:50% 44%}
+img[src$="studio-portrait.webp"]{object-position:50% 38%}
+img[src$="studio-team.webp"]{object-position:50% 30%}
+img[src$="studio-workshop.webp"]{object-position:50% 48%}
 figure{width:100vw;position:relative;overflow:hidden;background:var(--ink)}
 time{letter-spacing:.06em;font-variant-numeric:tabular-nums}
 h2{font-size:var(--sh);line-height:1.3;font-weight:900}
@@ -53,7 +64,7 @@ h2{font-size:var(--sh);line-height:1.3;font-weight:900}
 .cue:focus-visible{color:var(--w);outline:2px solid var(--cop);outline-offset:2px}
 /* collections: composed pairs, not a list */
 .cl{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.cl li{position:relative}
+.cl li{position:relative;min-width:0}
 .cl img{height:34vh}
 .cl .cap{padding:12px 14px 0}
 .cl h3{font-size:15px;line-height:1.5;font-weight:600}
@@ -157,7 +168,7 @@ html{scroll-behavior:auto}
 </article>
 <article class="mo">
 <figure class="ps ph-88">
-<img src="assets/warm.webp" alt="وعاءان معدنيان، أحدهمّا نحاس، على سطح أزرق داكن في ضوء جانبي" loading="lazy">
+<img src="assets/c-cu.webp" alt="أقراص نحاس دائرية مصقولة على سطح أسود، أحدها يحمل ختم أنالوج" loading="lazy">
 <figcaption class="op op--l">
 <time class="tm" datetime="16:30" dir="ltr">16:30</time>
 <h2 class="mh">يتغيّر الضوء</h2>
@@ -215,8 +226,7 @@ html{scroll-behavior:auto}
 <figcaption class="op"><h3 class="mh">إيتيرو</h3><p class="se">ستونوير، بين ديمومة الحجر والاستخدام اليومي.</p></figcaption>
 </figure>
 <ul class="cl">
-<li><figure><img src="assets/c-cu.webp" alt="أقراص نحاس دائرية على سطح أسود" loading="lazy"></figure>
-<div class="cap"><h3>كو</h3><p>نحاس، من أقدم معادن الإنسان، يحتفظ بالدفء ويبرد ببطء.</p></div></li>
+<li><div class="typo"><h3>كو</h3><p>نحاس، من أقدم معادن الإنسان، يحتفظ بالدفء ويبرد ببطء.</p></div></li>
 <li><figure><img src="assets/c-brass.webp" alt="قطع نحاس أصفر على خلفية سادة" loading="lazy"></figure>
 <div class="cap"><h3>نحاس أصفر</h3><p>دفء المعدن في أدوات الزينة والطقس والبيت.</p></div></li>
 </ul>
